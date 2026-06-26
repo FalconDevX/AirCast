@@ -1,0 +1,7 @@
+**/__pycache__/
+.venv
+data/
+.env
+data_from_kaggle/
+app/database.ini
+Data_Backup/
